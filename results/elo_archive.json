@@ -1,0 +1,44 @@
+{
+  "ratings": {
+    "Scripted Sweat-Bot": 1500.0,
+    "Uncapped Killaura-Bot": 1613.188061997636,
+    "Hybrid-Cheat-Bot": 1509.0401184025995,
+    "ArmC-Polished": 1567.86415225464,
+    "ArmC-80M": 1553.7408429532495,
+    "ArmC-60M": 1445.9114293499126,
+    "ArmC-40M": 1375.9764335981642,
+    "ArmC-20M": 1409.8332438164894,
+    "Best-ARM_C-Pre": 1476.6466939906893,
+    "Best-ARM_B": 1438.695684668749,
+    "Best-ARM_A": 1217.532909919841
+  },
+  "arm_c_curve": [
+    {
+      "steps_m": 20.0,
+      "name": "ArmC-20M",
+      "elo": 1409.8332438164894
+    },
+    {
+      "steps_m": 40.0,
+      "name": "ArmC-40M",
+      "elo": 1375.9764335981642
+    },
+    {
+      "steps_m": 60.0,
+      "name": "ArmC-60M",
+      "elo": 1445.9114293499126
+    },
+    {
+      "steps_m": 80.0,
+      "name": "ArmC-80M",
+      "elo": 1553.7408429532495
+    },
+    {
+      "steps_m": 140.0,
+      "name": "ArmC-Polished",
+      "elo": 1567.86415225464
+    }
+  ],
+  "cage_ticks": 100,
+  "reset_hidden_on_cage_open": true
+}

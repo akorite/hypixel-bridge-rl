@@ -1,0 +1,13 @@
+{
+  "name": "hypixel-bridge-rl-mineflayer",
+  "version": "1.0.0",
+  "description": "Live Minecraft 1.8.9 Mineflayer client connecting the 512-GRU Hypixel Bridge RL champion to a local server.",
+  "main": "mineflayer_bridge_bot.js",
+  "scripts": {
+    "start": "node mineflayer_bridge_bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.1",
+    "vec3": "^0.1.8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "devices": [
+    "cuda:0"
+  ],
+  "best_B": 4096,
+  "best_train_sps": 340248.1193773551,
+  "proj_450m_min": 26.45128506946565,
+  "proj_450m_usd": 1.2652531358227737,
+  "configs": {
+    "2048": {
+      "B": 2048,
+      "T": 128,
+      "compile_s": 57.901196068,
+      "sec_per_update": 1.2148991147500006,
+      "train_steps_per_sec": 215774.29501538773,
+      "rollout_steps_per_sec": 456542.81073927745
+    },
+    "4096": {
+      "B": 4096,
+      "T": 128,
+      "compile_s": 56.294512861,
+      "sec_per_update": 1.540899038500001,
+      "train_steps_per_sec": 340248.1193773551,
+      "rollout_steps_per_sec": 703926.9063163953
+    }
+  }
+}

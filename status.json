@@ -1,0 +1,123 @@
+{
+  "mode": "full_gpu_orchestrator",
+  "stage": "completed",
+  "devices": [
+    "cuda:0"
+  ],
+  "budget_sec": 9000.0,
+  "reserve_eval_sec": 2160.0,
+  "arms_progress": {
+    "arm_c_s0": {
+      "env_steps": 83492864,
+      "killaura_wr": 0.0078,
+      "sweat_wr": 0.4297,
+      "hybrid_wr": 0.1172,
+      "solo_bridge_bps": 2.78
+    },
+    "arm_b_s0": {
+      "env_steps": 35782656,
+      "killaura_wr": 0.0,
+      "sweat_wr": 0.0,
+      "hybrid_wr": 0.0,
+      "solo_bridge_bps": 0.0
+    },
+    "arm_a_s0": {
+      "env_steps": 11927552,
+      "killaura_wr": 0.0,
+      "sweat_wr": 0.0,
+      "hybrid_wr": 0.0,
+      "solo_bridge_bps": 0.0
+    },
+    "arm_c_s1": {
+      "env_steps": 11927552,
+      "killaura_wr": 0.0156,
+      "sweat_wr": 0.0078,
+      "hybrid_wr": 0.0391,
+      "solo_bridge_bps": 3.28
+    },
+    "arm_b_s1": {
+      "env_steps": 35782656,
+      "killaura_wr": 0.0078,
+      "sweat_wr": 0.0469,
+      "hybrid_wr": 0.0859,
+      "solo_bridge_bps": 0.0
+    },
+    "arm_a_s1": {
+      "env_steps": 11927552,
+      "killaura_wr": 0.0,
+      "sweat_wr": 0.0,
+      "hybrid_wr": 0.0,
+      "solo_bridge_bps": 0.0
+    },
+    "arm_c_s2": {
+      "env_steps": 11927552,
+      "killaura_wr": 0.1953,
+      "sweat_wr": 0.2812,
+      "hybrid_wr": 0.1719,
+      "solo_bridge_bps": 2.82
+    },
+    "arm_b_s2": {
+      "env_steps": 35782656,
+      "killaura_wr": 0.0,
+      "sweat_wr": 0.0,
+      "hybrid_wr": 0.0,
+      "solo_bridge_bps": 0.0
+    }
+  },
+  "best_checkpoints": {
+    "arm_c": {
+      "path": "checkpoints/arm_c_orch_best.pkl",
+      "combined_wr": 0.2086,
+      "killaura_wr": 0.1953,
+      "hybrid_wr": 0.1719,
+      "steps_m": 11.9
+    },
+    "arm_b": {
+      "path": "checkpoints/arm_b_orch_best.pkl",
+      "combined_wr": 0.0449,
+      "killaura_wr": 0.0078,
+      "hybrid_wr": 0.0859,
+      "steps_m": 35.8
+    },
+    "arm_a": {
+      "path": "checkpoints/arm_a_orch_best.pkl",
+      "combined_wr": 0.0,
+      "killaura_wr": 0.0,
+      "hybrid_wr": 0.0,
+      "steps_m": 11.9
+    }
+  },
+  "errors": [],
+  "elapsed_sec": 15409.5,
+  "elapsed_min": 256.83,
+  "est_spend_usd": 12.28,
+  "remaining_budget_sec": 0.0,
+  "updated_utc": "2026-12-04T20:12:34Z",
+  "benchmark": {
+    "best_B": 1024,
+    "T": 128,
+    "num_minibatches": 8,
+    "param_count": 2478650,
+    "compile_s": 74.7,
+    "sec_per_update": 2.06,
+    "train_steps_per_sec": 63716.1,
+    "rollout_steps_per_sec": 157156.6
+  },
+  "arm_step_plan": {
+    "arm_a": [
+      20000000,
+      20000000,
+      20000000
+    ],
+    "arm_b": [
+      60000000,
+      60000000,
+      60000000
+    ],
+    "arm_c": [
+      120000000,
+      60000000,
+      60000000
+    ]
+  }
+}

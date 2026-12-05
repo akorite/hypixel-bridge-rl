@@ -1,0 +1,17 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# Node / Mineflayer
+play_vs_bot/node_modules/
+play_vs_bot/package-lock.json
+
+# Large intermediate training checkpoints & transient run logs
+checkpoints/
+.bg-logs/
+run_all*.log
+status.json.tmp
+*.tmp
+.DS_Store

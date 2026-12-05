@@ -1,0 +1,18 @@
+{
+  "devices": [
+    "cpu:0"
+  ],
+  "diag_sneak_ratio": 1.4142024033930254,
+  "flat_crouch_bridge_bps": 1.171830985915493,
+  "ninja_speed_bridge_bps": 3.466666666666667,
+  "killaura_vs_random_wr": 1.0,
+  "steps_per_sec": 37403.249910223516,
+  "bench_results": {
+    "64": {
+      "steps_per_sec": 37403.249910223516,
+      "compile_s": 20.568834722998872
+    }
+  },
+  "est_gate2_200m_sim_min": 89.11881564661113,
+  "is_gpu": false
+}

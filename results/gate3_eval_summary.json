@@ -1,0 +1,649 @@
+{
+  "arm_a": {
+    "num_matches": 500,
+    "cage_ticks": 100,
+    "meta": {
+      "arm": "arm_a",
+      "seed": 0,
+      "stage": "stage2",
+      "env_steps": 11927552,
+      "wall_sec": 3205.4,
+      "killaura_wr": 0.0,
+      "killaura_gd": -2.9296875,
+      "sweat_wr": 0.0,
+      "sweat_gd": -2.3046875,
+      "hybrid_wr": 0.0,
+      "hybrid_gd": -0.7578125,
+      "combined_wr": 0.0,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 0.0,
+      "yaw_45_ratio": 0.0,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.8275862068965517,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks": 0.21875,
+      "pickaxe_breaks": 0.0,
+      "bow_hit_rate": 0.0,
+      "bypass_goal_rate": 0.0
+    },
+    "killaura": {
+      "win_rate": 0.0,
+      "goal_diff": -2.964,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 0.0,
+      "yaw_45_ratio": 0.0,
+      "sneak_cadence_hz": 0.0,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.7571428571428571,
+      "block_stops_per_match": 0.106,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks_per_match": 0.126,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 0.0,
+      "void_kills_per_match": 11.078,
+      "win_rate_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goal_diff_ci": [
+        -2.964,
+        -3.096,
+        -2.83
+      ]
+    },
+    "sweat": {
+      "win_rate": 0.0,
+      "goal_diff": -2.216,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 0.0,
+      "yaw_45_ratio": 0.0,
+      "sneak_cadence_hz": 0.0,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.08695652173913043,
+      "block_stops_per_match": 0.012,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks_per_match": 0.012,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 0.0,
+      "void_kills_per_match": 13.344,
+      "win_rate_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goal_diff_ci": [
+        -2.216,
+        -2.338,
+        -2.09
+      ]
+    },
+    "hybrid": {
+      "win_rate": 0.0,
+      "goal_diff": -0.39,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 0.0,
+      "yaw_45_ratio": 0.0,
+      "sneak_cadence_hz": 0.0,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.0,
+      "block_stops_per_match": 0.0,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks_per_match": 0.0,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 0.0,
+      "void_kills_per_match": 1.054,
+      "win_rate_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goal_diff_ci": [
+        -0.39,
+        -0.432,
+        -0.346
+      ]
+    }
+  },
+  "arm_b": {
+    "num_matches": 500,
+    "cage_ticks": 100,
+    "meta": {
+      "arm": "arm_b",
+      "seed": 1,
+      "stage": "stage2",
+      "env_steps": 35782656,
+      "wall_sec": 4829.1,
+      "killaura_wr": 0.0078125,
+      "killaura_gd": -0.9375,
+      "sweat_wr": 0.046875,
+      "sweat_gd": -0.484375,
+      "hybrid_wr": 0.0859375,
+      "hybrid_gd": -0.15625,
+      "combined_wr": 0.044921875,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 3.3087443168331294,
+      "yaw_45_ratio": 0.4508919604871547,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.2628327695249301,
+      "side_wall_clutch_saves": 13.9609375,
+      "block_stop_rate": 0.019795494032869065,
+      "staircase_bypass_rate": 1.0,
+      "hippo_blocks": 146.78125,
+      "pickaxe_breaks": 0.0,
+      "bow_hit_rate": 0.0,
+      "bypass_goal_rate": 1.0
+    },
+    "killaura": {
+      "win_rate": 0.01,
+      "goal_diff": -0.792,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 3.160924188855984,
+      "yaw_45_ratio": 0.4468669684674694,
+      "sneak_cadence_hz": 0.003600735802533561,
+      "wtap_ratio": 0.14285714285714285,
+      "clutch_save_rate": 0.1737072640150513,
+      "side_wall_clutch_saves": 11.818,
+      "block_stop_rate": 0.016512662559890486,
+      "block_stops_per_match": 4.246,
+      "staircase_bypass_rate": 1.0,
+      "hippo_blocks_per_match": 145.608,
+      "pickaxe_breaks_per_match": 0.002,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 1.0,
+      "void_kills_per_match": 5.768,
+      "win_rate_ci": [
+        0.01,
+        0.002,
+        0.02
+      ],
+      "goal_diff_ci": [
+        -0.792,
+        -0.878,
+        -0.71
+      ]
+    },
+    "sweat": {
+      "win_rate": 0.048,
+      "goal_diff": -0.454,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 3.419742301314496,
+      "yaw_45_ratio": 0.45795916691566746,
+      "sneak_cadence_hz": 0.001231698443726207,
+      "wtap_ratio": 0.23529411764705882,
+      "clutch_save_rate": 0.19200228914800774,
+      "side_wall_clutch_saves": 16.104,
+      "block_stop_rate": 0.016490602470771464,
+      "block_stops_per_match": 4.68,
+      "staircase_bypass_rate": 1.0,
+      "hippo_blocks_per_match": 136.89,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 0.972972972972973,
+      "void_kills_per_match": 5.13,
+      "win_rate_ci": [
+        0.048,
+        0.03,
+        0.068
+      ],
+      "goal_diff_ci": [
+        -0.454,
+        -0.526,
+        -0.38395000000000074
+      ]
+    },
+    "hybrid": {
+      "win_rate": 0.1,
+      "goal_diff": -0.052,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 3.4842655691123925,
+      "yaw_45_ratio": 0.543526461146912,
+      "sneak_cadence_hz": 0.0011854771638199779,
+      "wtap_ratio": 0.0,
+      "clutch_save_rate": 0.1814717357771527,
+      "side_wall_clutch_saves": 16.0,
+      "block_stop_rate": 0.007500356127561796,
+      "block_stops_per_match": 2.422,
+      "staircase_bypass_rate": 1.0,
+      "hippo_blocks_per_match": 121.09,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.0,
+      "gapple_efficiency": 0.0,
+      "bypass_goal_rate": 1.0,
+      "void_kills_per_match": 2.836,
+      "win_rate_ci": [
+        0.1,
+        0.074,
+        0.126
+      ],
+      "goal_diff_ci": [
+        -0.052,
+        -0.098,
+        -0.008
+      ]
+    }
+  },
+  "arm_c": {
+    "num_matches": 500,
+    "cage_ticks": 100,
+    "reset_hidden_on_cage_open": true,
+    "source_ckpt": "checkpoints/arm_c_polished_best.pkl",
+    "killaura": {
+      "win_rate": 0.042,
+      "goal_diff": -0.012,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 2.888888888888889,
+      "yaw_45_ratio": 0.5658536585365853,
+      "sneak_cadence_hz": 0.6829268292682927,
+      "wtap_ratio": 0.9583085906571654,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.13333333333333333,
+      "block_stops_per_match": 0.004,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks_per_match": 0.02,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.011111111111111112,
+      "gapple_efficiency": 0.7145575642245481,
+      "bypass_goal_rate": 0.8636363636363636,
+      "void_kills_per_match": 19.75,
+      "win_rate_ci": [
+        0.042,
+        0.026,
+        0.06
+      ],
+      "goal_diff_ci": [
+        -0.012,
+        -0.038,
+        0.016
+      ]
+    },
+    "sweat": {
+      "win_rate": 0.41,
+      "goal_diff": 0.518,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 1.5384615384615385,
+      "yaw_45_ratio": 0.7532467532467533,
+      "sneak_cadence_hz": 0.9090909090909091,
+      "wtap_ratio": 0.9624437702688565,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.0,
+      "block_stops_per_match": 0.0,
+      "staircase_bypass_rate": 0.0,
+      "hippo_blocks_per_match": 0.006,
+      "pickaxe_breaks_per_match": 0.0,
+      "bow_hit_rate": 0.04403616214639837,
+      "gapple_efficiency": 0.8013029315960912,
+      "bypass_goal_rate": 0.7806691449814126,
+      "void_kills_per_match": 14.344,
+      "win_rate_ci": [
+        0.41,
+        0.368,
+        0.4520499999999993
+      ],
+      "goal_diff_ci": [
+        0.518,
+        0.454,
+        0.584
+      ]
+    },
+    "hybrid": {
+      "win_rate": 0.042,
+      "goal_diff": 0.006,
+      "solo_bridge_bps": 0.0,
+      "solo_cross_rate": 0.0,
+      "match_bridge_bps": 1.6666666666666665,
+      "yaw_45_ratio": 0.528957528957529,
+      "sneak_cadence_hz": 0.5405405405405406,
+      "wtap_ratio": 0.7481981981981982,
+      "clutch_save_rate": 0.0,
+      "side_wall_clutch_saves": 0.0,
+      "block_stop_rate": 0.08333333333333333,
+      "block_stops_per_match": 0.002,
+      "staircase_bypass_rate": 0.9047619047619048,
+      "hippo_blocks_per_match": 0.012,
+      "pickaxe_breaks_per_match": 2.044,
+      "bow_hit_rate": 0.017267267267267267,
+      "gapple_efficiency": 0.8974358974358975,
+      "bypass_goal_rate": 1.0,
+      "void_kills_per_match": 2.726,
+      "win_rate_ci": [
+        0.042,
+        0.026,
+        0.06
+      ],
+      "goal_diff_ci": [
+        0.006,
+        -0.018,
+        0.03
+      ]
+    }
+  },
+  "polish_candidates": {
+    "arm_c_polished": {
+      "num_matches": 500,
+      "cage_ticks": 100,
+      "reset_hidden_on_cage_open": true,
+      "source_ckpt": "checkpoints/arm_c_polished_best.pkl",
+      "killaura": {
+        "win_rate": 0.042,
+        "goal_diff": -0.012,
+        "solo_bridge_bps": 0.0,
+        "solo_cross_rate": 0.0,
+        "match_bridge_bps": 2.888888888888889,
+        "yaw_45_ratio": 0.5658536585365853,
+        "sneak_cadence_hz": 0.6829268292682927,
+        "wtap_ratio": 0.9583085906571654,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.13333333333333333,
+        "block_stops_per_match": 0.004,
+        "staircase_bypass_rate": 0.0,
+        "hippo_blocks_per_match": 0.02,
+        "pickaxe_breaks_per_match": 0.0,
+        "bow_hit_rate": 0.011111111111111112,
+        "gapple_efficiency": 0.7145575642245481,
+        "bypass_goal_rate": 0.8636363636363636,
+        "void_kills_per_match": 19.75,
+        "win_rate_ci": [
+          0.042,
+          0.026,
+          0.06
+        ],
+        "goal_diff_ci": [
+          -0.012,
+          -0.038,
+          0.016
+        ]
+      },
+      "sweat": {
+        "win_rate": 0.41,
+        "goal_diff": 0.518,
+        "solo_bridge_bps": 0.0,
+        "solo_cross_rate": 0.0,
+        "match_bridge_bps": 1.5384615384615385,
+        "yaw_45_ratio": 0.7532467532467533,
+        "sneak_cadence_hz": 0.9090909090909091,
+        "wtap_ratio": 0.9624437702688565,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.0,
+        "block_stops_per_match": 0.0,
+        "staircase_bypass_rate": 0.0,
+        "hippo_blocks_per_match": 0.006,
+        "pickaxe_breaks_per_match": 0.0,
+        "bow_hit_rate": 0.04403616214639837,
+        "gapple_efficiency": 0.8013029315960912,
+        "bypass_goal_rate": 0.7806691449814126,
+        "void_kills_per_match": 14.344,
+        "win_rate_ci": [
+          0.41,
+          0.368,
+          0.4520499999999993
+        ],
+        "goal_diff_ci": [
+          0.518,
+          0.454,
+          0.584
+        ]
+      },
+      "hybrid": {
+        "win_rate": 0.042,
+        "goal_diff": 0.006,
+        "solo_bridge_bps": 0.0,
+        "solo_cross_rate": 0.0,
+        "match_bridge_bps": 1.6666666666666665,
+        "yaw_45_ratio": 0.528957528957529,
+        "sneak_cadence_hz": 0.5405405405405406,
+        "wtap_ratio": 0.7481981981981982,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.08333333333333333,
+        "block_stops_per_match": 0.002,
+        "staircase_bypass_rate": 0.9047619047619048,
+        "hippo_blocks_per_match": 0.012,
+        "pickaxe_breaks_per_match": 2.044,
+        "bow_hit_rate": 0.017267267267267267,
+        "gapple_efficiency": 0.8974358974358975,
+        "bypass_goal_rate": 1.0,
+        "void_kills_per_match": 2.726,
+        "win_rate_ci": [
+          0.042,
+          0.026,
+          0.06
+        ],
+        "goal_diff_ci": [
+          0.006,
+          -0.018,
+          0.03
+        ]
+      }
+    },
+    "arm_c_80m_reset": {
+      "num_matches": 500,
+      "cage_ticks": 100,
+      "reset_hidden_on_cage_open": true,
+      "source_ckpt": "checkpoints/archive/arm_c_s0_80M.pkl",
+      "killaura": {
+        "win_rate": 0.002,
+        "goal_diff": -0.316,
+        "solo_bridge_bps": 2.7758617509067176,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 2.0798668885191347,
+        "yaw_45_ratio": 0.883419175911252,
+        "sneak_cadence_hz": 5.055467511885896,
+        "wtap_ratio": 0.7234069832044104,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.025477707006369428,
+        "block_stops_per_match": 0.008,
+        "staircase_bypass_rate": 0.0,
+        "hippo_blocks_per_match": 0.158,
+        "pickaxe_breaks_per_match": 0.01,
+        "bow_hit_rate": 0.0906503854711026,
+        "gapple_efficiency": 1.0,
+        "bypass_goal_rate": 1.0,
+        "void_kills_per_match": 24.248,
+        "win_rate_ci": [
+          0.002,
+          0.0,
+          0.006
+        ],
+        "goal_diff_ci": [
+          -0.316,
+          -0.37,
+          -0.264
+        ]
+      },
+      "sweat": {
+        "win_rate": 0.332,
+        "goal_diff": 0.35,
+        "solo_bridge_bps": 2.7758617509067176,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 1.7543859649122806,
+        "yaw_45_ratio": 0.9408284023668639,
+        "sneak_cadence_hz": 5.393068469991547,
+        "wtap_ratio": 0.6935940588769568,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.017543859649122806,
+        "block_stops_per_match": 0.002,
+        "staircase_bypass_rate": 0.0,
+        "hippo_blocks_per_match": 0.026,
+        "pickaxe_breaks_per_match": 0.0,
+        "bow_hit_rate": 0.02177545110269548,
+        "gapple_efficiency": 1.0,
+        "bypass_goal_rate": 0.8160377358490566,
+        "void_kills_per_match": 16.37,
+        "win_rate_ci": [
+          0.332,
+          0.29,
+          0.374
+        ],
+        "goal_diff_ci": [
+          0.35,
+          0.292,
+          0.408
+        ]
+      },
+      "hybrid": {
+        "win_rate": 0.044,
+        "goal_diff": 0.01,
+        "solo_bridge_bps": 2.7758617509067176,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 1.5757575757575757,
+        "yaw_45_ratio": 0.9478112685056982,
+        "sneak_cadence_hz": 5.436148684630951,
+        "wtap_ratio": 0.46794300979519143,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.07692307692307693,
+        "block_stops_per_match": 0.01,
+        "staircase_bypass_rate": 0.9615384615384616,
+        "hippo_blocks_per_match": 0.018,
+        "pickaxe_breaks_per_match": 5.99,
+        "bow_hit_rate": 0.02029382470119522,
+        "gapple_efficiency": 1.0,
+        "bypass_goal_rate": 0.9615384615384616,
+        "void_kills_per_match": 4.33,
+        "win_rate_ci": [
+          0.044,
+          0.026,
+          0.062
+        ],
+        "goal_diff_ci": [
+          0.01,
+          -0.02,
+          0.04
+        ]
+      }
+    },
+    "arm_c_prev_reset": {
+      "num_matches": 500,
+      "cage_ticks": 100,
+      "reset_hidden_on_cage_open": true,
+      "source_ckpt": "checkpoints/arm_c_orch_best.pkl",
+      "killaura": {
+        "win_rate": 0.096,
+        "goal_diff": -0.242,
+        "solo_bridge_bps": 2.824257043143328,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 2.8074205961748318,
+        "yaw_45_ratio": 0.9327652601392872,
+        "sneak_cadence_hz": 5.461696026218763,
+        "wtap_ratio": 0.5301794453507341,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.0019863502088214324,
+        "block_stops_per_match": 0.078,
+        "staircase_bypass_rate": 1.0,
+        "hippo_blocks_per_match": 0.008,
+        "pickaxe_breaks_per_match": 6.916,
+        "bow_hit_rate": 0.1799000555247085,
+        "gapple_efficiency": 0.9622093023255814,
+        "bypass_goal_rate": 0.8581560283687943,
+        "void_kills_per_match": 13.964,
+        "win_rate_ci": [
+          0.096,
+          0.07,
+          0.122
+        ],
+        "goal_diff_ci": [
+          -0.242,
+          -0.32004999999999995,
+          -0.166
+        ]
+      },
+      "sweat": {
+        "win_rate": 0.134,
+        "goal_diff": -0.182,
+        "solo_bridge_bps": 2.824257043143328,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 2.7439689246285948,
+        "yaw_45_ratio": 0.9410413703176861,
+        "sneak_cadence_hz": 5.421111901375059,
+        "wtap_ratio": 0.44575725026852847,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.038510409539634444,
+        "block_stops_per_match": 1.576,
+        "staircase_bypass_rate": 1.0,
+        "hippo_blocks_per_match": 0.132,
+        "pickaxe_breaks_per_match": 6.096,
+        "bow_hit_rate": 0.07119914346895075,
+        "gapple_efficiency": 0.9371900826446281,
+        "bypass_goal_rate": 0.8738738738738738,
+        "void_kills_per_match": 6.812,
+        "win_rate_ci": [
+          0.134,
+          0.104,
+          0.164
+        ],
+        "goal_diff_ci": [
+          -0.182,
+          -0.276,
+          -0.096
+        ]
+      },
+      "hybrid": {
+        "win_rate": 0.122,
+        "goal_diff": -0.07,
+        "solo_bridge_bps": 2.824257043143328,
+        "solo_cross_rate": 1.0,
+        "match_bridge_bps": 2.8189897100093546,
+        "yaw_45_ratio": 0.9660148975791434,
+        "sneak_cadence_hz": 5.8030726256983245,
+        "wtap_ratio": 0.5028248587570622,
+        "clutch_save_rate": 0.0,
+        "side_wall_clutch_saves": 0.0,
+        "block_stop_rate": 0.0012082969725448077,
+        "block_stops_per_match": 0.036,
+        "staircase_bypass_rate": 1.0,
+        "hippo_blocks_per_match": 0.006,
+        "pickaxe_breaks_per_match": 4.67,
+        "bow_hit_rate": 0.06815703380588876,
+        "gapple_efficiency": 0.9373297002724795,
+        "bypass_goal_rate": 1.0,
+        "void_kills_per_match": 0.738,
+        "win_rate_ci": [
+          0.122,
+          0.094,
+          0.152
+        ],
+        "goal_diff_ci": [
+          -0.07,
+          -0.122,
+          -0.018
+        ]
+      }
+    }
+  },
+  "selected_champion": "arm_c_polished"
+}
